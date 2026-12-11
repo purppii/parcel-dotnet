@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parcel pickup check - FaceOnLive SDK</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">FaceOnLive SDK</header>
+  <main>
+    <h1>Parcel pickup check</h1>
+    <p>Releases a parcel only to the face that matches the order.</p>
+    <video id="camera" autoplay playsinline muted></video>
+      <canvas id="snapshot" hidden></canvas>
+      <div class="actions">
+        <button id="capture" type="button">Take photo</button>
+      </div>
+      <p id="status" role="status"></p>
+      <pre id="result" hidden></pre>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
